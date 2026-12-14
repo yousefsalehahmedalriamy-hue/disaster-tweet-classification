@@ -1,0 +1,1 @@
+Place the original labeled `train.csv` here. Expected columns: id, keyword, location, text, target. The dataset is not redistributed in this repository. Obtain it from the original source; the schema matches the [Kaggle disaster tweets competition](https://www.kaggle.com/competitions/nlp-getting-started/data). Check its terms before redistribution.
